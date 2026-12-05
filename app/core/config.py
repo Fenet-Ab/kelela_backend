@@ -43,7 +43,7 @@ class Settings(BaseSettings):
     access_token_expire_minutes: int = 1440
 
     # --- CORS / cookies ---
-    frontend_origin: str = "http://localhost:3000"
+    frontend_origin: str = "https://bruh-enat-hackaton-kelela-shield.vercel.app"
     session_cookie_name: str = "kelela_session"
     csrf_cookie_name: str = "kelela_csrf"
     cookie_secure: bool = False
